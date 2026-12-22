@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b12">
+  <meta name="description" content="NEXORA — From Motion to Creation. Platform eksperimen konversi proyek Alight Motion ke CapCut.">
+  <title>NEXORA — From Motion to Creation</title>
+  <style>
+    :root{--bg:#0b0b12;--panel:#13131e;--panel2:#191927;--line:#29283a;--text:#f5f3ff;--muted:#a5a1b8;--purple:#a78bfa;--purple2:#7654d6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% -15%,#30204d 0%,transparent 42%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(100% - 36px,1040px);margin:auto}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff10}
+    .brand{font-weight:900;letter-spacing:.17em;font-size:21px}.brand span{color:var(--purple)}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:13px}nav a:hover{color:white}
+    .hero{text-align:center;padding:76px 0 46px}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #a78bfa44;background:#a78bfa12;color:#c9b8ff;border-radius:99px;padding:8px 13px;font-size:11px;letter-spacing:.12em}
+    h1{font-size:clamp(44px,9vw,78px);line-height:1;margin:22px 0 12px;letter-spacing:.07em;font-weight:900}
+    h1 span{color:var(--purple)}.tagline{color:#d8d2e9;font-size:clamp(15px,2.5vw,19px);margin:0}
+    .intro{max-width:580px;margin:17px auto 0;color:var(--muted);line-height:1.7;font-size:14px}
+    .converter{max-width:690px;margin:0 auto 72px;padding:24px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#191827,#101019);box-shadow:0 22px 80px #0007}
+    .converter h2{font-size:19px;margin:0 0 7px}.sub{font-size:13px;color:var(--muted);margin:0 0 20px;line-height:1.6}
+    label{display:block;font-size:12px;color:#d9d4e9;margin:16px 0 8px}
+    input[type=url],input[type=file]{width:100%;border:1px solid #37344b;border-radius:12px;background:#0c0c14;color:white;padding:14px;font:inherit;font-size:14px;outline:none}
+    input:focus{border-color:var(--purple);box-shadow:0 0 0 3px #a78bfa20}
+    input[type=file]{padding:11px;color:var(--muted)}
+    .or{display:flex;align-items:center;gap:12px;color:#777287;font-size:11px;margin:15px 0}.or:before,.or:after{content:"";height:1px;background:var(--line);flex:1}
+    button{width:100%;border:0;border-radius:12px;padding:14px 18px;margin-top:18px;background:linear-gradient(100deg,var(--purple2),#a78bfa);color:#100c1d;font-size:14px;font-weight:800;cursor:pointer}
+    button:hover{filter:brightness(1.08)}button:disabled{opacity:.6;cursor:wait}
+    .notice{display:flex;gap:10px;background:#211c32;border:1px solid #59477f66;color:#cfc5e9;padding:13px;border-radius:12px;font-size:12px;line-height:1.6;margin-top:16px}
+    .notice b{color:#eee8ff}.status{display:none;margin-top:14px;padding:13px;border-radius:12px;background:#171b27;color:#d9d5e8;font-size:13px;line-height:1.6}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 70px}
+    .feature{padding:19px;border:1px solid var(--line);border-radius:16px;background:#11111a}.ico{font-size:21px}.feature h3{font-size:14px;margin:12px 0 7px}.feature p{font-size:12px;line-height:1.6;color:var(--muted);margin:0}
+    .about{border-top:1px solid var(--line);padding:34px 0 42px;display:flex;justify-content:space-between;gap:24px;align-items:flex-start}
+    .about h2{font-size:17px;margin:0 0 9px}.about p{max-width:600px;font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+    .dev{min-width:155px;padding:14px 16px;border:1px solid var(--line);border-radius:13px;background:#12121c}.dev small{display:block;color:var(--muted);font-size:10px;letter-spacing:.12em}.dev strong{display:block;margin-top:6px;letter-spacing:.08em}
+    footer{border-top:1px solid #ffffff10;padding:18px 0 26px;color:#777287;font-size:11px;display:flex;justify-content:space-between;gap:12px}
+    @media(max-width:650px){nav{gap:14px;font-size:12px}.hero{padding:58px 0 35px}.converter{padding:18px;margin-bottom:50px}.features{grid-template-columns:1fr}.about{display:block}.dev{margin-top:18px;width:max-content}footer{display:block}footer span{display:block;margin-top:6px}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#">NEX<span>ORA</span></a>
+    <nav><a href="#converter">Converter</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="eyebrow">✦ MOTION PROJECT WORKSPACE</div>
+      <h1>NEX<span>ORA</span></h1>
+      <p class="tagline">From Motion to Creation.</p>
+      <p class="intro">Ruang eksperimen untuk membantu kreator memindahkan ide dan proyek editing dari Alight Motion menuju workflow CapCut.</p>
+    </section>
+
+    <section class="converter wrap" id="converter">
+      <h2>Project Converter</h2>
+      <p class="sub">Masukkan tautan preset Alight Motion. Jika tautan tidak menyediakan data proyek yang dapat dibaca, gunakan file XML sebagai alternatif.</p>
+      <form id="convertForm">
+        <label for="amLink">LINK ALIGHT MOTION</label>
+        <input id="amLink" type="url" placeholder="https://alight.link/..." autocomplete="url">
+        <div class="or">ATAU UPLOAD FILE PROYEK</div>
+        <label for="xmlFile">FILE XML</label>
+        <input id="xmlFile" type="file" accept=".xml,text/xml,application/xml">
+        <button id="submitBtn" type="submit">Periksa Proyek</button>
+      </form>
+      <div class="notice"><span>ⓘ</span><div><b>Status pengembangan:</b> halaman ini adalah versi awal antarmuka. Mesin pengambilan data dan konversi CapCut belum terpasang. Situs tidak akan mengaku berhasil mengonversi sebelum proses tersebut benar-benar tersedia.</div></div>
+      <div class="status" id="status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="features wrap">
+      <article class="feature"><div class="ico">↗</div><h3>Link-first workflow</h3><p>Alur utama dirancang agar pengguna cukup menempelkan link preset.</p></article>
+      <article class="feature"><div class="ico">▤</div><h3>Project inspection</h3><p>Rencana pemeriksaan struktur proyek, layer, keyframe, dan aset yang tersedia.</p></article>
+      <article class="feature"><div class="ico">⇩</div><h3>CapCut export</h3><p>Ekspor akan diaktifkan setelah format proyek tujuan dan pemetaan kompatibilitas teruji.</p></article>
+    </section>
+
+    <section class="about wrap" id="about">
+      <div><h2>About NEXORA</h2><p>NEXORA adalah proyek platform kreatif yang dikembangkan untuk mengeksplorasi interoperabilitas proyek editing. Tujuannya adalah membuat alur kerja lintas aplikasi terasa lebih praktis, transparan, dan mudah digunakan.</p></div>
+      <div class="dev"><small>WEBSITE DEVELOPER</small><strong>DENJIE</strong><small style="margin-top:8px">INDEPENDENT DEVELOPER · INDONESIA</small></div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>© 2026 NEXORA. All Rights Reserved.</span><span>From Motion to Creation.</span></footer>
+
+  <script>
+    const form = document.getElementById('convertForm');
+    const linkInput = document.getElementById('amLink');
+    const fileInput = document.getElementById('xmlFile');
+    const statusBox = document.getElementById('status');
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const link = linkInput.value.trim();
+      const file = fileInput.files[0];
+
+      if (!link && !file) {
+        statusBox.style.display = 'block';
+        statusBox.textContent = 'Masukkan link Alight Motion atau pilih file XML terlebih dahulu.';
+        return;
+      }
+      if (link) {
+        try {
+          const parsed = new URL(link);
+          if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') throw new Error();
+        } catch {
+          statusBox.style.display = 'block';
+          statusBox.textContent = 'Format link belum valid. Periksa kembali tautan yang kamu masukkan.';
+          return;
+        }
+      }
+      if (file && !file.name.toLowerCase().endsWith('.xml')) {
+        statusBox.style.display = 'block';
+        statusBox.textContent = 'Untuk versi awal, file alternatif yang diterima adalah XML.';
+        return;
+      }
+      statusBox.style.display = 'block';
+      statusBox.textContent = 'Input berhasil diperiksa di browser. Mesin konversi belum tersedia, jadi belum ada proyek CapCut yang dibuat. Tahap berikutnya adalah membangun backend untuk membaca sumber proyek dan menguji format ekspor.';
+    });
+  </script>
+</body>
+</html>
